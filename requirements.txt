@@ -1,0 +1,9 @@
+# requirements.txt - dependencies for Frameworks Assignment
+
+pandas
+matplotlib
+seaborn
+streamlit
+wordcloud
+jupyter
+
